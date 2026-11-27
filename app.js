@@ -60,7 +60,14 @@
           {
             date: "Nov-Present",
             title: "University of Nottingham Space Society",
-            desc: "Web Developer"
+            desc: "Full Stack Developer",
+            links: [
+              {
+                href: "https://uon-space-society.github.io/",
+                iconClass: "icon-internet",
+                title: "Internet",
+              }
+            ],
           },
           {
             date: "Oct | Hackathon",
