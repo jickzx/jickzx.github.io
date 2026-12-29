@@ -50,6 +50,11 @@
           //   className: "span-2",
           // },
           {
+            date: "Dec | Project",
+            title: "KeyPlays",
+            desc: "Pause songs without pausing videos"
+          },
+          {
             date: "Nov | Hackathon",
             title: "DurHack '26",
           },
@@ -72,7 +77,7 @@
           {
             date: "Oct | Hackathon",
             title: "OxHack '26",
-            desc: "The first external!"
+            desc: "The first external hackathon they've hosted!"
           },
           {
             date: "Oct-Present",
