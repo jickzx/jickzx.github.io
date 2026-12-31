@@ -65,12 +65,12 @@
             date: "Dec | Project",
             title: "KeyPlays",
             desc: "Pause songs without pausing videos",
-            links: [{
+            links: [
+              {
               href: "https://github.com/jickzx/KeyPlay",
               iconClass: "icon-internet",
               title: "Internet"
-            }
-
+              }
             ],
           },
           {
