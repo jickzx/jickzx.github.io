@@ -52,7 +52,7 @@
           {
             date: "Dec | Project",
             title: "Angineering",
-            desc: "fun lil side project with multiple other people",
+            desc: "fun lil side project with other students",
             links: [
               {
                 href: "https://angineering.co.uk/",
@@ -64,7 +64,14 @@
           {
             date: "Dec | Project",
             title: "KeyPlays",
-            desc: "Pause songs without pausing videos"
+            desc: "Pause songs without pausing videos",
+            links: [{
+              href: "https://github.com/jickzx/KeyPlay",
+              iconClass: "icon-internet",
+              title: "Internet"
+            }
+
+            ],
           },
           {
             date: "Nov | Hackathon",
