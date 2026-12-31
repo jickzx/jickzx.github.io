@@ -51,6 +51,18 @@
           // },
           {
             date: "Dec | Project",
+            title: "Angineering",
+            desc: "fun lil side project with multiple other people",
+            links: [
+              {
+                href: "https://angineering.co.uk/",
+                iconClass: "icon-internet",
+                title: "Internet",
+              }
+            ]
+          },
+          {
+            date: "Dec | Project",
             title: "KeyPlays",
             desc: "Pause songs without pausing videos"
           },
